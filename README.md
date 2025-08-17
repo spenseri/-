@@ -1,6 +1,7 @@
 # 桌面快捷方式管理器
 
 一个 Windows 桌面快捷方式管理工具，支持拖拽文件和文件夹创建快捷方式。提供三个版本：
+<img width="464" height="899" alt="image" src="https://github.com/user-attachments/assets/cad5f0e3-c6e4-4855-ba91-8ac871e870e7" />
 
 ## 版本对比
 
